@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prueba Cerrada en Google Play — Chat Anime</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Fuente Inter -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Inter', sans-serif;
+      background: radial-gradient(circle at top center, #2d1b4e 0%, #0d0b14 55%, #07060a 100%);
+    }
+    .step-card {
+      background: rgba(24, 19, 36, 0.82);
+      backdrop-filter: blur(12px);
+      border: 1px solid rgba(167, 139, 250, 0.22);
+    }
+    .glow-btn {
+      box-shadow: 0 10px 28px -6px rgba(139, 92, 246, 0.5);
+    }
+  </style>
+</head>
+<body class="min-h-screen text-gray-100 antialiased selection:bg-violet-500/30 selection:text-violet-200">
+
+  <main class="w-full max-w-xl mx-auto px-4 py-10 sm:py-14">
+
+    <!-- Encabezado principal -->
+    <header class="text-center mb-8">
+      <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-emerald-500/15 border border-emerald-400/30 text-emerald-300 text-xs font-semibold tracking-wide uppercase mb-4">
+        <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+        Prueba Cerrada Oficial • Google Play
+      </div>
+
+      <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white mb-3">
+        Chat Anime
+      </h1>
+      <p class="text-sm sm:text-base text-violet-200/80 leading-relaxed max-w-md mx-auto">
+        Estoy por publicar la app en Google Play y necesito personas que la prueben antes. Haz estos <strong class="text-white">3 pasos en orden</strong> (te toma 2 minutos).
+      </p>
+    </header>
+
+    <!-- Aviso de cuenta de Google -->
+    <div class="mb-6 p-3.5 rounded-2xl bg-violet-950/50 border border-violet-500/30 flex items-center gap-3 text-xs sm:text-sm text-violet-100">
+      <svg class="w-5 h-5 text-violet-400 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+      </svg>
+      <span>Usa la <strong>misma cuenta de Google</strong> que tienes en la Play Store de tu celular.</span>
+    </div>
+
+    <!-- Lista de pasos -->
+    <section class="space-y-4 mb-8">
+
+      <!-- Paso 1 -->
+      <div class="step-card rounded-3xl p-5 sm:p-6 transition hover:border-violet-400/45">
+        <div class="flex items-start gap-4">
+          <div class="w-9 h-9 rounded-2xl bg-violet-600/25 border border-violet-400/40 text-violet-300 font-extrabold text-base flex items-center justify-center shrink-0">
+            1
+          </div>
+          <div class="w-full">
+            <h2 class="text-base sm:text-lg font-bold text-white mb-1">
+              Únete al grupo de testers
+            </h2>
+            <p class="text-xs sm:text-sm text-gray-300/90 mb-4">
+              Abre el grupo y toca el botón <strong class="text-white">"Unirte al grupo"</strong>. Esto le da permiso a Google Play para mostrarte la app.
+            </p>
+            <a href="https://groups.google.com/g/testers-chat-anime"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-violet-600 to-fuchsia-600 hover:from-violet-500 hover:to-fuchsia-500 text-white font-semibold text-sm flex items-center justify-center gap-2 transition transform active:scale-[0.98] glow-btn">
+              <span>Unirme al grupo de Google</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paso 2 -->
+      <div class="step-card rounded-3xl p-5 sm:p-6 transition hover:border-violet-400/45">
+        <div class="flex items-start gap-4">
+          <div class="w-9 h-9 rounded-2xl bg-fuchsia-600/25 border border-fuchsia-400/40 text-fuchsia-300 font-extrabold text-base flex items-center justify-center shrink-0">
+            2
+          </div>
+          <div class="w-full">
+            <h2 class="text-base sm:text-lg font-bold text-white mb-1">
+              Acepta ser verificador
+            </h2>
+            <p class="text-xs sm:text-sm text-gray-300/90 mb-4">
+              Cuando ya estés dentro del grupo, entra aquí y toca <strong class="text-white">"Hacerse verificador"</strong>.
+            </p>
+            <a href="https://play.google.com/apps/testing/com.chatotaku.chat_otaku"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="w-full py-3.5 px-4 rounded-xl bg-white/10 hover:bg-white/15 border border-violet-300/30 text-white font-semibold text-sm flex items-center justify-center gap-2 transition transform active:scale-[0.98]">
+              <span>Hacerse verificador</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Paso 3 -->
+      <div class="step-card rounded-3xl p-5 sm:p-6 transition hover:border-emerald-400/45">
+        <div class="flex items-start gap-4">
+          <div class="w-9 h-9 rounded-2xl bg-emerald-500/20 border border-emerald-400/40 text-emerald-300 font-extrabold text-base flex items-center justify-center shrink-0">
+            3
+          </div>
+          <div class="w-full">
+            <h2 class="text-base sm:text-lg font-bold text-white mb-1">
+              Descarga Chat Anime en Google Play
+            </h2>
+            <p class="text-xs sm:text-sm text-gray-300/90 mb-4">
+              Toca <strong class="text-white">"Descargar en Google Play"</strong> e instala la app oficial.
+            </p>
+            <a href="https://play.google.com/store/apps/details?id=com.chatotaku.chat_otaku"
+               target="_blank"
+               rel="noopener noreferrer"
+               class="w-full py-3.5 px-4 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 text-white font-semibold text-sm flex items-center justify-center gap-2 transition transform active:scale-[0.98] shadow-lg shadow-emerald-950/50">
+              <span>Abrir en Google Play</span>
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4"></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- Notas importantes -->
+    <section class="step-card rounded-3xl p-5 sm:p-6 mb-6">
+      <h3 class="text-sm font-bold uppercase tracking-wider text-violet-300 mb-3">
+        Importante antes de instalar
+      </h3>
+      <ul class="space-y-2.5 text-xs sm:text-sm text-gray-300 leading-relaxed">
+        <li class="flex items-start gap-2.5">
+          <span class="text-amber-400 font-bold">•</span>
+          <span>Si ya tienes la app que bajaste de GitHub (APK), <strong class="text-white">desinstálala antes</strong> de bajar la de Play Store.</span>
+        </li>
+        <li class="flex items-start gap-2.5">
+          <span class="text-amber-400 font-bold">•</span>
+          <span>Déjala instalada y <strong class="text-white">ábrela cada 2 o 3 días durante 2 semanas</strong>. Google necesita ver que se usa para aprobarla.</span>
+        </li>
+        <li class="flex items-start gap-2.5">
+          <span class="text-emerald-400 font-bold">•</span>
+          <span>Entras con tu cuenta de Google y <strong class="text-white">conservas tu perfil y tus datos</strong>.</span>
+        </li>
+      </ul>
+    </section>
+
+    <!-- Acciones extra: copiar invitación y soporte -->
+    <footer class="text-center space-y-4">
+      <button
+        type="button"
+        onclick="copiarInvitacion()"
+        class="w-full sm:w-auto px-5 py-3 rounded-xl bg-white/5 hover:bg-white/10 border border-white/15 text-xs sm:text-sm font-medium text-violet-200 transition cursor-pointer inline-flex items-center justify-center gap-2">
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 16H6a2 2 0 01-2-2V6a2 2 0 012-2h8a2 2 0 012 2v2m-6 12h8a2 2 0 002-2v-8a2 2 0 00-2-2h-8a2 2 0 00-2 2v8a2 2 0 002 2z"></path>
+        </svg>
+        Copiar mensaje para compartir por WhatsApp
+      </button>
+
+      <p id="toast" class="text-xs font-medium text-emerald-400 opacity-0 transition-opacity duration-300 h-4">
+        ¡Mensaje copiado!
+      </p>
+
+      <p class="text-xs text-gray-400 pt-2">
+        ¿Algo falló? Escribe a
+        <a href="mailto:chatanimeradiosuportt@gmail.com" class="text-violet-300 hover:text-violet-200 underline underline-offset-2">
+          chatanimeradiosuportt@gmail.com
+        </a>
+        <br>
+        <span class="inline-block mt-2 text-gray-500">¡Gracias por ayudar a lanzar Chat Anime!</span>
+      </p>
+    </footer>
+
+  </main>
+
+  <script>
+    // Texto listo para compartir por WhatsApp o Discord
+    const mensajeInvitacion = `Hola,
+
+Estoy por publicar Chat Anime en Google Play y necesito personas que la prueben antes. Quedan unos pocos pasos y te toma 2 minutos.
+
+Haz esto EN ORDEN, con la cuenta de Google que usas en Play Store:
+
+1. Únete al grupo de testers:
+https://groups.google.com/g/testers-chat-anime
+(toca "Unirte al grupo")
+
+2. Cuando estés dentro, abre este enlace y toca "Hacerse verificador":
+https://play.google.com/apps/testing/com.chatotaku.chat_otaku
+
+3. Toca "Descargar en Google Play" e instala la app:
+https://play.google.com/store/apps/details?id=com.chatotaku.chat_otaku
+
+Importante:
+- Si ya tienes la app que bajaste de GitHub, desinstálala antes.
+- Abre la app cada 2 o 3 días durante 2 semanas. Google necesita ver que se usa para aprobarla.
+- Entras con tu cuenta de Google y conservas tu perfil y tus datos.
+- Si algo falla, respóndeme o escribe a chatanimeradiosuportt@gmail.com
+
+¡Gracias por ayudarme!`;
+
+    function copiarInvitacion() {
+      const textarea = document.createElement('textarea');
+      textarea.value = mensajeInvitacion;
+      textarea.setAttribute('readonly', '');
+      textarea.style.position = 'fixed';
+      textarea.style.opacity = '0';
+      document.body.appendChild(textarea);
+      textarea.select();
+      document.execCommand('copy');
+      document.body.removeChild(textarea);
+
+      const toast = document.getElementById('toast');
+      toast.classList.remove('opacity-0');
+      setTimeout(() => {
+        toast.classList.add('opacity-0');
+      }, 2400);
+    }
+  </script>
+
+</body>
+</html>
